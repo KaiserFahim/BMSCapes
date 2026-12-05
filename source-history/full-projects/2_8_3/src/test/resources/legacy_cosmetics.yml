@@ -1,0 +1,76 @@
+# BMSCapes 2.5.0 - armor appearance only, Minecraft Java 26.2 / ItemsAdder 4.0.18.
+# Every item has its own unlock: bms.cosmetics.<set-id>.<part>.
+# No skin is granted by default, including to OP. Give an explicit unlock or *. 
+# Choices persist in players/<UUID>.yml; permissions are rechecked every 5 ticks.
+enabled: true
+schema-version: 2
+sets:
+  soul_skull:
+    name: Soul Skull
+    enabled: true
+    items:
+      helmet: bms_soul_skull:soul_skull_helmet
+      chestplate: bms_soul_skull:soul_skull_chestplate
+      leggings: bms_soul_skull:soul_skull_leggings
+      boots: bms_soul_skull:soul_skull_boots
+      wings: bms_soul_skull:soul_skull_wings
+      sword: bms_soul_skull:soul_skull_sword
+      spear: bms_soul_skull:soul_skull_spear
+      axe: bms_soul_skull:soul_skull_axe
+      pickaxe: bms_soul_skull:soul_skull_pickaxe
+      shovel: bms_soul_skull:soul_skull_shovel
+      hoe: bms_soul_skull:soul_skull_hoe
+      bow: bms_soul_skull:soul_skull_bow
+      crossbow: bms_soul_skull:soul_skull_crossbow
+      shield: bms_soul_skull:soul_skull_shield
+      fishingrod: bms_soul_skull:soul_skull_fishingrod
+    back:
+      # Match this item's original thirdperson_lefthand transform (shield slot).
+      # Works with older configs too: the default attachment is offhand.
+      # Legacy scale/height/back-offset below apply only with attachment: fixed.
+      attachment: offhand
+      reference:
+        scale: 1.0
+        offset-x: 0.0
+        offset-y: 0.0
+        offset-z: 0.0
+      scale: 1.00
+      height: 1.40
+      crouching-height: 1.15
+      back-offset: 0.20
+  cursed_archivist:
+    name: Cursed Archivist
+    enabled: true
+    items:
+      helmet: bms_cursed_archivist:cursed_archivist_helmet
+      chestplate: bms_cursed_archivist:cursed_archivist_chestplate
+      leggings: bms_cursed_archivist:cursed_archivist_leggings
+      boots: bms_cursed_archivist:cursed_archivist_boots
+      wings: bms_cursed_archivist:cursed_archivist_wings
+      sword: bms_cursed_archivist:cursed_archivist_sword
+      spear: bms_cursed_archivist:cursed_archivist_spear
+      axe: bms_cursed_archivist:cursed_archivist_axe
+      pickaxe: bms_cursed_archivist:cursed_archivist_pickaxe
+      shovel: bms_cursed_archivist:cursed_archivist_shovel
+      hoe: bms_cursed_archivist:cursed_archivist_hoe
+      bow: bms_cursed_archivist:cursed_archivist_bow
+      crossbow: bms_cursed_archivist:cursed_archivist_crossbow
+      shield: bms_cursed_archivist:cursed_archivist_shield
+      fishingrod: bms_cursed_archivist:cursed_archivist_fishingrod
+    back:
+      attachment: offhand
+      reference:
+        scale: 1.0
+        offset-x: 0.0
+        offset-y: 0.0
+        offset-z: 0.0
+      scale: 1.30
+      height: 1.40
+      crouching-height: 1.15
+      back-offset: 0.20
+
+# Future set: add another unique ID here with the same items/back structure.
+# Only list pieces that exist. Each listed piece automatically gets its own
+# permission. <set>.all and <set>.* unlock all pieces listed for that set.
+# Adding menu definitions/alignment changes needs /bmscosmetics reload only.
+# Adding new models/textures also needs /iazip, hosting and ForcePack URL/SHA1.

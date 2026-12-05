@@ -1,0 +1,62 @@
+# Install on Survival, alongside ItemsAdder 4.0.18. Requires the clean-ID Revision 12 assets.
+enabled: true
+show-to-owner: true
+# Reconstruct the ordinary client torso turn from live movement/look packets.
+# This no longer reads the server player's cached visual body-yaw field.
+follow-body-yaw: true
+yaw-offset-degrees: 0
+view-distance-blocks: 48
+equipment-check-interval-ticks: 5
+visibility-check-interval-ticks: 5
+
+# Show selected, unlocked skins on matching gear throughout personal inventory,
+# hotbar, cursor, chests and other container windows. Views are per player.
+# false restores the previous held/worn-only appearance behavior.
+# Apply changes with /bmscapes reload.
+inventory-appearance:
+  enabled: true
+
+movement:
+  enabled: true
+  interval-ticks: 2
+  max-swing-degrees: 32
+
+# Fixed attachment is the default, with no running/idle cape-style sway.
+# Existing configs use these defaults automatically; no overwrite is required.
+attachments:
+  # Smooth changed cape/wing poses over one client tick (50 ms at 20 TPS).
+  # 0 = instant updates; 2-3 = softer turns with more visible delay.
+  # Missing option defaults to 1. Apply with /bmscapes reload.
+  interpolation-ticks: 1
+  armor-capes-sway: false
+  back-offset-adjustment: -0.06
+  # Only real progression chestplates in bms_metals; cosmetic wings are unchanged.
+  # Extra clearance in blocks, following the standing/sneaking torso pivot.
+  # Missing settings use these defaults even with an older config.yml.
+  metal-capes:
+    extra-back-clearance: 0.14
+
+# Dragon Fossil is the material for the Dragonslayer set.
+# Config-only alignment changes need /bmscapes reload, without a pack reupload.
+sets:
+  dragonslayer:
+    chestplate: bms_metals:dragon_fossil_chestplate
+    cape-item: bms_metals:dragonslayer_cape
+    scale: 1.25
+    standing-anchor-height: 1.50
+    crouching-anchor-height: 1.25
+    back-offset: 0.20
+  dark-lord:
+    chestplate: bms_metals:dark_metal_chestplate
+    cape-item: bms_metals:dark_lord_cape
+    scale: 1.25
+    standing-anchor-height: 1.50
+    crouching-anchor-height: 1.25
+    back-offset: 0.20
+  hero:
+    chestplate: bms_metals:star_metal_chestplate
+    cape-item: bms_metals:hero_cape
+    scale: 1.25
+    standing-anchor-height: 1.50
+    crouching-anchor-height: 1.25
+    back-offset: 0.20

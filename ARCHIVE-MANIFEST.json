@@ -1,0 +1,338 @@
+{
+  "name": "BMSCapes",
+  "repo": "BMSCapes",
+  "version": "2.8.2-capeview",
+  "live": true,
+  "artifact": "artifacts/BMSCapes-2.8.2-capeview.jar",
+  "sha256": "103ce6e254e8499358fef7ff8da40b20c01b92abe23333e7df9e7933c991751e",
+  "source_root": "G:/BMS_Cape_Torso_Offhand_20261129/source",
+  "source_files": [
+    {
+      "class": "net/bms/capes/AttachmentPassengers",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\AttachmentPassengers.java",
+      "sha256": "31ad15aacfd9a0ce63364a679daa6fc38fa792871f95a68103bbf1bfdcca1a9a",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\AttachmentPassengers.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/BackFacing",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\BackFacing.java",
+      "sha256": "580c2d1d0213f4547cd2a67c8783ef89dea37a8cb659bf1304652fb85a8503ef",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\BackFacing.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_0\\src\\main\\java\\net\\bms\\capes\\BackFacing.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_1\\src\\main\\java\\net\\bms\\capes\\BackFacing.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_2\\src\\main\\java\\net\\bms\\capes\\BackFacing.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_1\\src\\main\\java\\net\\bms\\capes\\BackFacing.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_0\\src\\main\\java\\net\\bms\\capes\\BackFacing.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_2\\src\\main\\java\\net\\bms\\capes\\BackFacing.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/BackLogic",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\BackLogic.java",
+      "sha256": "cdf8c952ea62ae9851a1294fad01d8bac7708980e4abaeb855f7c925e6a18f4a",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\BackLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_2\\src\\main\\java\\net\\bms\\capes\\BackLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_0\\src\\main\\java\\net\\bms\\capes\\BackLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_1\\src\\main\\java\\net\\bms\\capes\\BackLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_0\\src\\main\\java\\net\\bms\\capes\\BackLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_1\\src\\main\\java\\net\\bms\\capes\\BackLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_2\\src\\main\\java\\net\\bms\\capes\\BackLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_1\\src\\main\\java\\net\\bms\\capes\\BackLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_0\\src\\main\\java\\net\\bms\\capes\\BackLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_2_0\\src\\main\\java\\net\\bms\\capes\\BackLogic.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/BackPose",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\BackPose.java",
+      "sha256": "8642d5633227cf14bc9e75743312a8f7bc9caf57b4e59532cf264bf00b347659",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\BackPose.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_0\\src\\main\\java\\net\\bms\\capes\\BackPose.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_1\\src\\main\\java\\net\\bms\\capes\\BackPose.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_1\\src\\main\\java\\net\\bms\\capes\\BackPose.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_2\\src\\main\\java\\net\\bms\\capes\\BackPose.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/BackTransport",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\BackTransport.java",
+      "sha256": "c68aee7077f91f8e8a6280b2b03c03ef082d5abaa77f728b71733b34b9caf787",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\BackTransport.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_1\\src\\main\\java\\net\\bms\\capes\\BackTransport.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_0\\src\\main\\java\\net\\bms\\capes\\BackTransport.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/BedrockVisuals",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\BedrockVisuals.java",
+      "sha256": "0ab6b32064161b149f29f9005e5ea7277f34547759bbf47f3276650b8d0f6a27",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\BedrockVisuals.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/BMSCapes",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\BMSCapes.java",
+      "sha256": "9b0c438fb6126c13ef298660f0dfad9ec66b6a9b7daa0210d69bee3ebb6a25cc",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\BMSCapes.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_1\\src\\main\\java\\net\\bms\\capes\\BMSCapes.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_0\\src\\main\\java\\net\\bms\\capes\\BMSCapes.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_2\\src\\main\\java\\net\\bms\\capes\\BMSCapes.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_1\\src\\main\\java\\net\\bms\\capes\\BMSCapes.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_0\\src\\main\\java\\net\\bms\\capes\\BMSCapes.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_2\\src\\main\\java\\net\\bms\\capes\\BMSCapes.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_1\\src\\main\\java\\net\\bms\\capes\\BMSCapes.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_0\\src\\main\\java\\net\\bms\\capes\\BMSCapes.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_2_0\\src\\main\\java\\net\\bms\\capes\\BMSCapes.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_1_0\\src\\main\\java\\net\\bms\\capes\\BMSCapes.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_0_0\\src\\main\\java\\net\\bms\\capes\\BMSCapes.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_1_0_1\\src\\main\\java\\net\\bms\\capes\\BMSCapes.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes\\src\\main\\java\\net\\bms\\capes\\BMSCapes.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/CapeLogic",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\CapeLogic.java",
+      "sha256": "313fc43cf5613a7b01a82e2e711584a209bea806f406ef3fe0a4898915861b1c",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\CapeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_1\\src\\main\\java\\net\\bms\\capes\\CapeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_0\\src\\main\\java\\net\\bms\\capes\\CapeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_0\\src\\main\\java\\net\\bms\\capes\\CapeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_2\\src\\main\\java\\net\\bms\\capes\\CapeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_1\\src\\main\\java\\net\\bms\\capes\\CapeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_2\\src\\main\\java\\net\\bms\\capes\\CapeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_1\\src\\main\\java\\net\\bms\\capes\\CapeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_0\\src\\main\\java\\net\\bms\\capes\\CapeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_2_0\\src\\main\\java\\net\\bms\\capes\\CapeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_1_0\\src\\main\\java\\net\\bms\\capes\\CapeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_1_0_1\\src\\main\\java\\net\\bms\\capes\\CapeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_0_0\\src\\main\\java\\net\\bms\\capes\\CapeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes\\src\\main\\java\\net\\bms\\capes\\CapeLogic.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/ClientAttachments",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\ClientAttachments.java",
+      "sha256": "485de21f5c018deec4350968fee7544421d10748d1d4a0ffbc8edb7100db6bab",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\ClientAttachments.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/CosmeticsConfigMigration",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\CosmeticsConfigMigration.java",
+      "sha256": "fc2d92890e5bb320f708c1ce2305371a16437eaf73023944ea13709585ee2fc6",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\CosmeticsConfigMigration.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_1\\src\\main\\java\\net\\bms\\capes\\CosmeticsConfigMigration.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/InventoryAppearances",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\InventoryAppearances.java",
+      "sha256": "9240e193eb430f86e7ddd718eb5fc5130518373eaf819e0ad5d1090554ac2ba3",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\InventoryAppearances.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_0\\src\\main\\java\\net\\bms\\capes\\InventoryAppearances.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_2\\src\\main\\java\\net\\bms\\capes\\InventoryAppearances.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_1\\src\\main\\java\\net\\bms\\capes\\InventoryAppearances.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_1\\src\\main\\java\\net\\bms\\capes\\InventoryAppearances.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_0\\src\\main\\java\\net\\bms\\capes\\InventoryAppearances.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/InventoryVisualLogic",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\InventoryVisualLogic.java",
+      "sha256": "9152e13d1202e5199256f490dfdf8dc0d31f8eafa78f58f1859daa9e279f346a",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\InventoryVisualLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_1\\src\\main\\java\\net\\bms\\capes\\InventoryVisualLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_2\\src\\main\\java\\net\\bms\\capes\\InventoryVisualLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_0\\src\\main\\java\\net\\bms\\capes\\InventoryVisualLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_0\\src\\main\\java\\net\\bms\\capes\\InventoryVisualLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_1\\src\\main\\java\\net\\bms\\capes\\InventoryVisualLogic.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/MenuPreviewChecks",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\MenuPreviewChecks.java",
+      "sha256": "14277be5cb3a2aad61017990f5f15311b7a18756970b10c84b06c6eb58ead262",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\MenuPreviewChecks.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_2\\src\\main\\java\\net\\bms\\capes\\MenuPreviewChecks.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_0\\src\\main\\java\\net\\bms\\capes\\MenuPreviewChecks.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_1\\src\\main\\java\\net\\bms\\capes\\MenuPreviewChecks.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/MenuPreviews",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\MenuPreviews.java",
+      "sha256": "a2d3d2653f4d912b73225592fc04f7c0703261950c4166472a0434b920eb2751",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\MenuPreviews.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_1\\src\\main\\java\\net\\bms\\capes\\MenuPreviews.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_0\\src\\main\\java\\net\\bms\\capes\\MenuPreviews.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_2\\src\\main\\java\\net\\bms\\capes\\MenuPreviews.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/MetalCapePose",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\MetalCapePose.java",
+      "sha256": "5be95bfe12b5fb0db6284644792f0aa383e5f38a3d1a5b040b94fc613b51953e",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\MetalCapePose.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/NativeCapeVisibility",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\NativeCapeVisibility.java",
+      "sha256": "32e89ddc89b5d3c87b8ca7adc3f66a7d0d9ea04c2d09fc5a7657689d2cc9d497",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\NativeCapeVisibility.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_0\\src\\main\\java\\net\\bms\\capes\\NativeCapeVisibility.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_0\\src\\main\\java\\net\\bms\\capes\\NativeCapeVisibility.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_1\\src\\main\\java\\net\\bms\\capes\\NativeCapeVisibility.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_1\\src\\main\\java\\net\\bms\\capes\\NativeCapeVisibility.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_2\\src\\main\\java\\net\\bms\\capes\\NativeCapeVisibility.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_2\\src\\main\\java\\net\\bms\\capes\\NativeCapeVisibility.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_1\\src\\main\\java\\net\\bms\\capes\\NativeCapeVisibility.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_0\\src\\main\\java\\net\\bms\\capes\\NativeCapeVisibility.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_2_0\\src\\main\\java\\net\\bms\\capes\\NativeCapeVisibility.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/NativeInventoryHash",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\NativeInventoryHash.java",
+      "sha256": "b64ba578498833b036c7c82f48abd0e538b9cb14eb69f440e939c4675f51be71",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\NativeInventoryHash.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_1\\src\\main\\java\\net\\bms\\capes\\NativeInventoryHash.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_0\\src\\main\\java\\net\\bms\\capes\\NativeInventoryHash.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_0\\src\\main\\java\\net\\bms\\capes\\NativeInventoryHash.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_2\\src\\main\\java\\net\\bms\\capes\\NativeInventoryHash.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_1\\src\\main\\java\\net\\bms\\capes\\NativeInventoryHash.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/TorsoPose",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\TorsoPose.java",
+      "sha256": "b6ff41145ed4a20b3c43071846594b3e893cad4c7eb617b5f29f6add987d7deb",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\TorsoPose.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/VisualOverlay",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\VisualOverlay.java",
+      "sha256": "09533ec2c5527f7e18df278a228fd1de64af974dff7b2158bfd1628b68fc0e6d",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\VisualOverlay.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_2\\src\\main\\java\\net\\bms\\capes\\VisualOverlay.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_0\\src\\main\\java\\net\\bms\\capes\\VisualOverlay.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_1\\src\\main\\java\\net\\bms\\capes\\VisualOverlay.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_0\\src\\main\\java\\net\\bms\\capes\\VisualOverlay.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_1\\src\\main\\java\\net\\bms\\capes\\VisualOverlay.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_2\\src\\main\\java\\net\\bms\\capes\\VisualOverlay.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_1\\src\\main\\java\\net\\bms\\capes\\VisualOverlay.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_0\\src\\main\\java\\net\\bms\\capes\\VisualOverlay.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_2_0\\src\\main\\java\\net\\bms\\capes\\VisualOverlay.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_1_0\\src\\main\\java\\net\\bms\\capes\\VisualOverlay.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_0_0\\src\\main\\java\\net\\bms\\capes\\VisualOverlay.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/VisualOverlayChecks",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\VisualOverlayChecks.java",
+      "sha256": "fa379d50dd8d78b7f3862b3f976ef4554d961d631a49cd46e40d5217a8cf304b",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\VisualOverlayChecks.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_1\\src\\main\\java\\net\\bms\\capes\\VisualOverlayChecks.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_0\\src\\main\\java\\net\\bms\\capes\\VisualOverlayChecks.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_2\\src\\main\\java\\net\\bms\\capes\\VisualOverlayChecks.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_1\\src\\main\\java\\net\\bms\\capes\\VisualOverlayChecks.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_0\\src\\main\\java\\net\\bms\\capes\\VisualOverlayChecks.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_2\\src\\main\\java\\net\\bms\\capes\\VisualOverlayChecks.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_1\\src\\main\\java\\net\\bms\\capes\\VisualOverlayChecks.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_0\\src\\main\\java\\net\\bms\\capes\\VisualOverlayChecks.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_2_0\\src\\main\\java\\net\\bms\\capes\\VisualOverlayChecks.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_1_0\\src\\main\\java\\net\\bms\\capes\\VisualOverlayChecks.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_0_0\\src\\main\\java\\net\\bms\\capes\\VisualOverlayChecks.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/Wardrobe",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\Wardrobe.java",
+      "sha256": "479e3103c53fa697c209557aece5baf09f7ae75a5bcead709b18b45ad0c91f0f",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\Wardrobe.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_1\\src\\main\\java\\net\\bms\\capes\\Wardrobe.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_0\\src\\main\\java\\net\\bms\\capes\\Wardrobe.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_2\\src\\main\\java\\net\\bms\\capes\\Wardrobe.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_1\\src\\main\\java\\net\\bms\\capes\\Wardrobe.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_0\\src\\main\\java\\net\\bms\\capes\\Wardrobe.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_2\\src\\main\\java\\net\\bms\\capes\\Wardrobe.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_1\\src\\main\\java\\net\\bms\\capes\\Wardrobe.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_0\\src\\main\\java\\net\\bms\\capes\\Wardrobe.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_2_0\\src\\main\\java\\net\\bms\\capes\\Wardrobe.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_1_0\\src\\main\\java\\net\\bms\\capes\\Wardrobe.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_0_0\\src\\main\\java\\net\\bms\\capes\\Wardrobe.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/WardrobeLogic",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\WardrobeLogic.java",
+      "sha256": "8c0ff2f30849aa6b9783c64002a1751b88c2d28751ab0b1700865481423df79b",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\WardrobeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_2\\src\\main\\java\\net\\bms\\capes\\WardrobeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_1\\src\\main\\java\\net\\bms\\capes\\WardrobeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_1\\src\\main\\java\\net\\bms\\capes\\WardrobeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_0\\src\\main\\java\\net\\bms\\capes\\WardrobeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_0\\src\\main\\java\\net\\bms\\capes\\WardrobeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_2\\src\\main\\java\\net\\bms\\capes\\WardrobeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_1\\src\\main\\java\\net\\bms\\capes\\WardrobeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_0\\src\\main\\java\\net\\bms\\capes\\WardrobeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_2_0\\src\\main\\java\\net\\bms\\capes\\WardrobeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_1_0\\src\\main\\java\\net\\bms\\capes\\WardrobeLogic.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_0_0\\src\\main\\java\\net\\bms\\capes\\WardrobeLogic.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/WingPose",
+      "source": "G:\\BMS_Cape_Torso_Offhand_20261129\\source\\src\\main\\java\\net\\bms\\capes\\WingPose.java",
+      "sha256": "744293c1ff306d4e1d17a2f8893960ccb1397c6376510a63d3b8f4706360402d",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\elytra_cosmetics_20261105\\source\\src\\main\\java\\net\\bms\\capes\\WingPose.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_0\\src\\main\\java\\net\\bms\\capes\\WingPose.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_1\\src\\main\\java\\net\\bms\\capes\\WingPose.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_1\\src\\main\\java\\net\\bms\\capes\\WingPose.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_5_0\\src\\main\\java\\net\\bms\\capes\\WingPose.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_4_2\\src\\main\\java\\net\\bms\\capes\\WingPose.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_2\\src\\main\\java\\net\\bms\\capes\\WingPose.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_1\\src\\main\\java\\net\\bms\\capes\\WingPose.java",
+        "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-10-26\\you\\work\\bms_capes_2_3_0\\src\\main\\java\\net\\bms\\capes\\WingPose.java"
+      ]
+    },
+    {
+      "class": "net/bms/capes/CapeOwnerViewGuard",
+      "source": "G:\\CodexWork\\dark-lord-keep-v2-cape-20261129\\src\\net\\bms\\capes\\CapeOwnerViewGuard.java",
+      "sha256": "fa9bc6578628614c4930178c0574294fd33950a89efaa1a0e398bbbcdc2d26eb",
+      "alternatives": []
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\CodexWork\\shop-previews-20261201\\BMSCapes-2.8.2-capeview.jar",
+    "G:\\CodexWork\\dark-lord-keep-v2-cape-20261129\\BMSCapes-2.8.2-capeview.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}

@@ -1,0 +1,30 @@
+name: BMSCapes
+version: 2.8.3
+main: net.bms.capes.BMSCapes
+api-version: '26.2'
+description: Permission-based armor, weapon and tool skins with back cosmetics for BMS Java 26.2.
+authors: [BMS]
+depend: [ItemsAdder, packetevents]
+softdepend: [LibsDisguises]
+commands:
+  bmscosmetics:
+    aliases: [bmsskins, bmswardrobe]
+    description: Select unlocked armor, weapon, tool and wing skins.
+    permission: bms.cosmetics.menu
+    usage: /bmscosmetics [clear|reload|selftest]
+  bmscapes:
+    description: Toggle your capes/wings; admin status and configuration reload.
+    usage: /bmscapes [menu|on|off|toggle|armor|cosmetics|minecraft|status|reload|cameraguard on|off]
+permissions:
+  bms.capes.toggle:
+    description: Show or hide your own BMS capes and wings, including progression capes.
+    default: true
+  bms.cosmetics.menu:
+    description: Open the cosmetics menu and remove selected cosmetics.
+    default: true
+  bms.cosmetics.admin:
+    description: Reload cosmetic definitions and run synthetic visual-component checks.
+    default: op
+  bms.capes.admin:
+    description: Inspect and reload the BMS cape helper.
+    default: op

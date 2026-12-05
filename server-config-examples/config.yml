@@ -1,0 +1,12 @@
+enabled: true
+show-to-owner: true
+follow-body-yaw: true
+yaw-offset-degrees: 0
+view-distance-blocks: 48
+equipment-check-interval-ticks: 5
+visibility-check-interval-ticks: 5
+movement:
+  enabled: true
+  interval-ticks: 2
+  max-swing-degrees: 32
+sets: {}

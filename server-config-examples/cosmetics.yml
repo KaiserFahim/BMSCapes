@@ -1,0 +1,215 @@
+enabled: true
+schema-version: 6
+sets:
+  elytra_auto:
+    name: Auto Elytra
+    enabled: true
+    items:
+      elytra: bms_elytra_skins:auto_elytra
+  elytra_rainbow:
+    name: Rainbow Elytra
+    enabled: true
+    items:
+      elytra: bms_elytra_skins:rainbow_elytra
+  elytra_armored:
+    name: Armored Elytra
+    enabled: true
+    items:
+      elytra: bms_elytra_skins:armored_elytra
+  elytra_leather:
+    name: Leather Elytra
+    enabled: true
+    items:
+      elytra: bms_elytra_skins:leather_elytra
+  elytra_skeleton:
+    name: Skeleton Elytra
+    enabled: true
+    items:
+      elytra: bms_elytra_skins:skeleton_elytra
+  elytra_ender:
+    name: Ender Elytra
+    enabled: true
+    items:
+      elytra: bms_elytra_skins:ender_elytra
+  elytra_allay:
+    name: Allay Elytra
+    enabled: true
+    items:
+      elytra: bms_elytra_skins:allay_elytra
+  elytra_glass:
+    name: Glass Elytra
+    enabled: true
+    items:
+      elytra: bms_elytra_skins:glass_elytra
+  soul_skull:
+    name: Soul Skull
+    enabled: true
+    items:
+      helmet: bms_soul_skull:soul_skull_helmet
+      chestplate: bms_soul_skull:soul_skull_chestplate
+      leggings: bms_soul_skull:soul_skull_leggings
+      boots: bms_soul_skull:soul_skull_boots
+      wings: bms_soul_skull:soul_skull_wings
+      sword: bms_soul_skull:soul_skull_sword
+      spear: bms_soul_skull:soul_skull_spear
+      axe: bms_soul_skull:soul_skull_axe
+      pickaxe: bms_soul_skull:soul_skull_pickaxe
+      shovel: bms_soul_skull:soul_skull_shovel
+      hoe: bms_soul_skull:soul_skull_hoe
+      bow: bms_soul_skull:soul_skull_bow
+      crossbow: bms_soul_skull:soul_skull_crossbow
+      shield: bms_soul_skull:soul_skull_shield
+      fishingrod: bms_soul_skull:soul_skull_fishingrod
+      mace: bms_soul_skull:soul_skull_mace
+    back:
+      scale: 1.0
+      height: 1.4
+      crouching-height: 1.15
+      back-offset: 0.2
+  cursed_archivist:
+    name: Cursed Archivist
+    enabled: true
+    items:
+      helmet: bms_cursed_archivist:cursed_archivist_helmet
+      chestplate: bms_cursed_archivist:cursed_archivist_chestplate
+      leggings: bms_cursed_archivist:cursed_archivist_leggings
+      boots: bms_cursed_archivist:cursed_archivist_boots
+      wings: bms_cursed_archivist:cursed_archivist_wings
+      sword: bms_cursed_archivist:cursed_archivist_sword
+      spear: bms_cursed_archivist:cursed_archivist_spear
+      axe: bms_cursed_archivist:cursed_archivist_axe
+      pickaxe: bms_cursed_archivist:cursed_archivist_pickaxe
+      shovel: bms_cursed_archivist:cursed_archivist_shovel
+      hoe: bms_cursed_archivist:cursed_archivist_hoe
+      bow: bms_cursed_archivist:cursed_archivist_bow
+      crossbow: bms_cursed_archivist:cursed_archivist_crossbow
+      shield: bms_cursed_archivist:cursed_archivist_shield
+      fishingrod: bms_cursed_archivist:cursed_archivist_fishingrod
+      mace: bms_cursed_archivist:cursed_archivist_mace
+    back:
+      scale: 1.3
+      height: 1.4
+      crouching-height: 1.15
+      back-offset: 0.2
+  imperial_drakegoat:
+    name: Imperial Drakegoat
+    enabled: true
+    items:
+      helmet: bms_imperial_drakegoat:imperial_drakegoat_helmet
+      chestplate: bms_imperial_drakegoat:imperial_drakegoat_chestplate
+      leggings: bms_imperial_drakegoat:imperial_drakegoat_leggings
+      boots: bms_imperial_drakegoat:imperial_drakegoat_boots
+      wings: bms_imperial_drakegoat:imperial_drakegoat_wings
+      sword: bms_imperial_drakegoat:imperial_drakegoat_sword
+      spear: bms_imperial_drakegoat:imperial_drakegoat_spear
+      axe: bms_imperial_drakegoat:imperial_drakegoat_axe
+      pickaxe: bms_imperial_drakegoat:imperial_drakegoat_pickaxe
+      shovel: bms_imperial_drakegoat:imperial_drakegoat_shovel
+      hoe: bms_imperial_drakegoat:imperial_drakegoat_hoe
+      bow: bms_imperial_drakegoat:imperial_drakegoat_bow
+      crossbow: bms_imperial_drakegoat:imperial_drakegoat_crossbow
+      shield: bms_imperial_drakegoat:imperial_drakegoat_shield
+      fishingrod: bms_imperial_drakegoat:imperial_drakegoat_fishingrod
+      mace: bms_imperial_drakegoat:imperial_drakegoat_mace
+    back:
+      attachment: offhand
+      reference:
+        scale: 1.0
+        offset-x: 0.0
+        offset-y: 0.0
+        offset-z: 0.0
+      scale: 1.0
+      height: 1.4
+      crouching-height: 1.15
+      back-offset: 0.2
+      sway: false
+  dragon_mecha_overlord:
+    name: Dragon Mecha Overlord
+    enabled: true
+    items:
+      helmet: bms_dragon_mecha_overlord:dragon_mecha_overlord_helmet
+      chestplate: bms_dragon_mecha_overlord:dragon_mecha_overlord_chestplate
+      leggings: bms_dragon_mecha_overlord:dragon_mecha_overlord_leggings
+      boots: bms_dragon_mecha_overlord:dragon_mecha_overlord_boots
+      wings: bms_dragon_mecha_overlord:dragon_mecha_overlord_wings
+      sword: bms_dragon_mecha_overlord:dragon_mecha_overlord_sword
+      spear: bms_dragon_mecha_overlord:dragon_mecha_overlord_spear
+      axe: bms_dragon_mecha_overlord:dragon_mecha_overlord_axe
+      pickaxe: bms_dragon_mecha_overlord:dragon_mecha_overlord_pickaxe
+      shovel: bms_dragon_mecha_overlord:dragon_mecha_overlord_shovel
+      hoe: bms_dragon_mecha_overlord:dragon_mecha_overlord_hoe
+      bow: bms_dragon_mecha_overlord:dragon_mecha_overlord_bow
+      crossbow: bms_dragon_mecha_overlord:dragon_mecha_overlord_crossbow
+      shield: bms_dragon_mecha_overlord:dragon_mecha_overlord_shield
+      fishingrod: bms_dragon_mecha_overlord:dragon_mecha_overlord_fishingrod
+      mace: bms_dragon_mecha_overlord:dragon_mecha_overlord_mace
+    back:
+      attachment: offhand
+      reference:
+        scale: 1.0
+        offset-x: 0.0
+        offset-y: 0.0
+        offset-z: 0.0
+      scale: 1.0
+      height: 1.4
+      crouching-height: 1.15
+      back-offset: 0.2
+      sway: false
+  dark_loyal:
+    name: Dark Loyal
+    enabled: true
+    items:
+      helmet: bms_dark_loyal:dark_loyal_helmet
+      chestplate: bms_dark_loyal:dark_loyal_chestplate
+      leggings: bms_dark_loyal:dark_loyal_leggings
+      boots: bms_dark_loyal:dark_loyal_boots
+      wings: bms_dark_loyal:dark_loyal_wings
+      sword: bms_dark_loyal:dark_loyal_sword
+      spear: bms_dark_loyal:dark_loyal_spear
+      axe: bms_dark_loyal:dark_loyal_axe
+      pickaxe: bms_dark_loyal:dark_loyal_pickaxe
+      shovel: bms_dark_loyal:dark_loyal_shovel
+      hoe: bms_dark_loyal:dark_loyal_hoe
+      bow: bms_dark_loyal:dark_loyal_bow
+      crossbow: bms_dark_loyal:dark_loyal_crossbow
+      shield: bms_dark_loyal:dark_loyal_shield
+      fishingrod: bms_dark_loyal:dark_loyal_fishingrod
+      mace: bms_dark_loyal:dark_loyal_mace
+    back:
+      attachment: offhand
+      reference:
+        scale: 1.0
+        offset-x: 0.0
+        offset-y: 0.0
+        offset-z: 0.0
+      scale: 1.0
+      height: 1.4
+      crouching-height: 1.15
+      back-offset: 0.2
+      sway: false
+  dark_lord_v2:
+    name: Dark Lord V2
+    enabled: true
+    items:
+      wings: bms_metals:dark_lord_cape_2
+    back:
+      attachment: torso
+      reference:
+        scale: 1.0
+        offset-x: 0.0
+        offset-y: 0.0
+        offset-z: 0.0
+      scale: 1.25
+      height: 1.5
+      crouching-height: 1.25
+      back-offset: 0.3
+      sway: false
+elytra-assets:
+- bms_elytra_skins:auto_elytra
+- bms_elytra_skins:rainbow_elytra
+- bms_elytra_skins:armored_elytra
+- bms_elytra_skins:leather_elytra
+- bms_elytra_skins:skeleton_elytra
+- bms_elytra_skins:ender_elytra
+- bms_elytra_skins:allay_elytra
+- bms_elytra_skins:glass_elytra
